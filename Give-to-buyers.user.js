@@ -1,8 +1,10 @@
 // ==UserScript==
 // @name         Scythe Installer
 // @namespace    https://scythe.local/install
-// @version      11.2
+// @version      11.3
 // @description  The only Scythe file. Delete every other Scythe script.
+// @updateURL    https://raw.githubusercontent.com/SimpleScriptsOfficial/Scythe/main/Give-to-buyers.user.js
+// @downloadURL  https://raw.githubusercontent.com/SimpleScriptsOfficial/Scythe/main/Give-to-buyers.user.js
 // @match        *://*.kour.io/*
 // @match        *://kour.io/*
 // @include      *kour.io*
