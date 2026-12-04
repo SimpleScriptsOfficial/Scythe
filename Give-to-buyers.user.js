@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name        Give-to-buyers.user.js
+// @name         Give-to-buyers.user.js
 // @namespace    https://scythe.local/install
 // @version      11.3
 // @description  The only Scythe file. Delete every other Scythe script.
