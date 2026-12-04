@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Scythe Installer
 // @namespace    https://scythe.local/install
-// @version      11.3
+// @version      11.4
 // @description  The only Scythe file. Delete every other Scythe script.
 // @updateURL    https://raw.githubusercontent.com/SimpleScriptsOfficial/Scythe/main/Give-to-buyers.user.js
 // @downloadURL  https://raw.githubusercontent.com/SimpleScriptsOfficial/Scythe/main/Give-to-buyers.user.js
@@ -191,7 +191,7 @@
     if (document.getElementById('sy-gate')) return;
     const root = document.createElement('div');
     root.id = 'sy-gate';
-    root.innerHTML = '<style>#sy-gate{position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;background:rgba(12,12,12,.4);font-family:Segoe UI,sans-serif;color:#161616}#sy-gate form{width:min(380px,92vw);padding:28px 26px 18px;border-radius:16px;background:#fff;box-shadow:0 18px 50px rgba(0,0,0,.18)}#sy-gate .mark{display:flex;align-items:center;gap:10px}#sy-gate svg{width:28px;height:28px;flex:0 0 auto}#sy-gate b{font-size:16px;letter-spacing:.22em}#sy-gate p{margin:14px 0 0;color:#555;font-size:14px;line-height:1.45}#sy-gate input{width:100%;box-sizing:border-box;margin-top:16px;padding:12px 12px;border-radius:10px;border:1px solid #e4e4e4;background:#fafafa;font:inherit;font-size:15px}#sy-gate button{width:100%;margin-top:10px;padding:12px;border:0;border-radius:10px;background:#161616;color:#fff;font-weight:650;cursor:pointer}#sy-gate button:disabled{opacity:.55;cursor:default}#sy-gate button.owner{margin-top:6px;background:transparent;color:#666;font-size:13px;font-weight:550}#sy-gate small{display:block;min-height:18px;margin-top:8px;color:#c62828;font-size:13px;line-height:1.35}#sy-gate .fine{margin:8px 0 0;color:#8a8a8a;font-size:12px}#sy-gate .discord{display:block;margin:16px 0 0;padding-top:14px;border-top:1px solid #eee;text-align:center;color:#161616;font-size:13px;font-weight:650;text-decoration:none}#sy-gate .discord span{display:block;margin-top:3px;color:#666;font-weight:500;font-size:12px}</style><form><div class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 28 L21 8" fill="none" stroke="#161616" stroke-width="2" stroke-linecap="round"/><path d="M20 9c5-.4 9-.2 11-3-2 5.5-6 7.5-11 7.2 1.6-.8 2.4-2.4 0-4.2z" fill="#161616"/></svg><b>SCYTHE</b></div><p>Paste a key. This is the only Scythe script you should have installed.</p><input name="key" autocomplete="off" spellcheck="false" placeholder="SYP-XXXX-XXXX-XXXX"><button type="submit">Continue</button><button type="button" class="owner">Owner sign in</button><small></small><p class="fine">A red message means that key was refused. Delete it and paste a new one.</p><a class="discord" href="https://discord.gg/BTPheBR3GU" target="_blank" rel="noopener">Join The Discord For The Key<span>discord.gg/BTPheBR3GU</span></a></form>';
+    root.innerHTML = '<style>#sy-gate{position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;background:rgba(12,12,12,.4);font-family:Segoe UI,sans-serif;color:#161616}#sy-gate form{width:min(380px,92vw);padding:28px 26px 18px;border-radius:16px;background:#fff;box-shadow:0 18px 50px rgba(0,0,0,.18)}#sy-gate .mark{display:flex;align-items:center;gap:10px}#sy-gate svg{width:28px;height:28px;flex:0 0 auto}#sy-gate b{font-size:16px;letter-spacing:.22em}#sy-gate p{margin:14px 0 0;color:#555;font-size:14px;line-height:1.45}#sy-gate input{width:100%;box-sizing:border-box;margin-top:16px;padding:12px 12px;border-radius:10px;border:1px solid #e4e4e4;background:#fafafa;font:inherit;font-size:15px}#sy-gate button{width:100%;margin-top:10px;padding:12px;border:0;border-radius:10px;background:#161616;color:#fff;font-weight:650;cursor:pointer}#sy-gate button:disabled{opacity:.55;cursor:default}#sy-gate button.owner{margin-top:6px;background:transparent;color:#666;font-size:13px;font-weight:550}#sy-gate small{display:block;min-height:18px;margin-top:8px;color:#c62828;font-size:13px;line-height:1.35}#sy-gate .fine{margin:8px 0 0;color:#8a8a8a;font-size:12px}#sy-gate .discord{display:block;margin:16px 0 0;padding-top:14px;border-top:1px solid #eee;text-align:center;color:#161616;font-size:13px;font-weight:650;text-decoration:none}#sy-gate .discord span{display:block;margin-top:3px;color:#666;font-weight:500;font-size:12px}</style><form><div class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 28 L21 8" fill="none" stroke="#161616" stroke-width="2" stroke-linecap="round"/><path d="M20 9c5-.4 9-.2 11-3-2 5.5-6 7.5-11 7.2 1.6-.8 2.4-2.4 0-4.2z" fill="#161616"/></svg><b>SCYTHE</b></div><p>Paste a key. This is the only Scythe script you should have installed.</p><input name="key" autocomplete="off" spellcheck="false" placeholder="SYP-XXXX-XXXX-XXXX"><button type="submit">Continue</button><button type="button" class="owner">Owner sign in</button><button type="button" class="owner" id="sy-clear">Use a normal key</button><small></small><p class="fine">A red message means that key was refused. Delete it and paste a new one.</p><a class="discord" href="https://discord.gg/BTPheBR3GU" target="_blank" rel="noopener">Join The Discord For The Key<span>discord.gg/BTPheBR3GU</span></a></form>';
     (document.body || document.documentElement).appendChild(root);
     const form = root.querySelector('form');
     const input = form.querySelector('input');
@@ -218,6 +218,16 @@
         root.remove();
         location.reload();
       });
+    });
+    const clearBtn = form.querySelector('#sy-clear');
+    clearBtn.addEventListener('click', () => {
+      GM_setValue('sy-owner', '');
+      GM_setValue('sy-key', '');
+      GM_setValue('sy-payload', '');
+      GM_setValue('sy-exp', 0);
+      GM_setValue('sy-block', '');
+      input.value = '';
+      err.textContent = 'Owner mode cleared. Paste a normal key.';
     });
     ownerBtn.addEventListener('click', () => {
       const code = input.value.trim();
@@ -260,8 +270,30 @@
   setTimeout(pulse, 5000);
   setInterval(pulse, 45000);
 
+  function ownerSignOut() {
+    GM_setValue('sy-owner', '');
+    GM_setValue('sy-key', '');
+    GM_setValue('sy-payload', '');
+    GM_setValue('sy-exp', 0);
+    GM_setValue('sy-block', '');
+    location.reload();
+  }
+
+  function showOwnerBar() {
+    if (document.getElementById('sy-owner-bar')) return;
+    const bar = document.createElement('button');
+    bar.id = 'sy-owner-bar';
+    bar.type = 'button';
+    bar.textContent = 'Owner · Sign out';
+    bar.setAttribute('style', 'position:fixed;z-index:2147483647;right:14px;bottom:14px;padding:8px 12px;border:0;border-radius:999px;background:#161616;color:#fff;font:13px/1.2 Segoe UI,sans-serif;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.25)');
+    bar.addEventListener('click', ownerSignOut);
+    (document.body || document.documentElement).appendChild(bar);
+  }
+
   const ownerSaved = GM_getValue('sy-owner', '');
   if (ownerSaved) {
+    if (document.body) showOwnerBar();
+    else document.addEventListener('DOMContentLoaded', showOwnerBar);
     verifyOwner(ownerSaved, (error, data) => {
       if (error) {
         if (!hardFail(error) && Date.now() < exp && cached) return;
